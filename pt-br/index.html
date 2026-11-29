@@ -44,6 +44,7 @@ Para que os rankings online e o recurso de amigos funcionem, ele envia ao servid
 	<li><b>um código de convite</b> e quem convidou você para o jogo,</li>
 	<li><b>amigos, desafios e mensagens</b>: sua lista de amigos, os desafios entre amigos com os resultados e as mensagens prontas dos desafios (o jogo não envia texto livre),</li>
 	<li><b>denúncias e bloqueios</b>: quem você denuncia e por quê, e quem você bloqueia. Só a administração do jogo vê as denúncias; o jogador denunciado não é avisado,</li>
+	<li><b>mensagens da equipe do jogo</b>: se a administração do jogo te enviar uma mensagem (por exemplo, um agradecimento por relatar um bug ou um pedido de desculpas, às vezes com um presente no jogo), o texto, o presente e quando ela foi entregue ficam salvos na sua conta,</li>
 	<li><b>um token de notificação</b> (só se você permitir notificações): um identificador aleatório do app no seu celular, usado para enviar a você notificações sobre desafios de amigos e um resumo diário da sua defesa nos duelos.
 	As notificações são entregues pelo <a href="https://firebase.google.com/support/privacy">Google Firebase Cloud Messaging</a>; o token é usado apenas para isso
 	e é guardado junto com o idioma do jogo e o fuso horário do celular, para que as notificações cheguem no seu idioma e em um horário razoável. Ele é excluído quando você exclui sua conta online ou desativa as notificações; se você desinstalar o jogo,
@@ -57,7 +58,7 @@ Seu apelido, sua aparência e seus resultados ficam visíveis publicamente nos r
 <a href="https://policies.google.com/privacy">Google Play Games</a> no celular, o jogo também faz backup do seu progresso nos Jogos salvos da sua Conta do Google,
 para que ele possa ser restaurado depois de reinstalar o jogo ou em um celular novo. Os dados do jogo também podem entrar no backup do sistema Android
 (se ele estiver ativado no seu celular). Os dois backups são gerenciados pelo Google; não temos acesso à sua Conta do Google.</p>
-<p><b>Lembretes locais.</b> Se você permitir as notificações do jogo, ele agenda lembretes no seu celular (Recompensa diária, Desafio diário antes de terminar, desafio de um amigo antes de expirar); depois que o celular é reiniciado, ele os agenda de novo. Eles são agendados apenas no dispositivo, e nada é enviado ao servidor por causa deles. Para desativá-los, desative as notificações do jogo nas configurações do celular.</p>
+<p><b>Lembretes locais.</b> Se você permitir as notificações do jogo, ele agenda lembretes no seu celular (Recompensa diária, Desafio diário antes de terminar, desafio de um amigo antes de expirar); depois que o celular é reiniciado, ele os agenda de novo. Eles são agendados apenas no dispositivo, e nada é enviado ao servidor por causa deles. Para desativá-los, desative as notificações do jogo nas configurações do celular. Com o seu consentimento para as estatísticas de jogo, elas registram apenas que um lembrete apareceu e se ele abriu o jogo (veja Estatísticas de jogo).</p>
 
 <p><b>Relatórios de erro.</b> Quando você envia um relatório de erro no jogo, o desenvolvedor recebe por e-mail, por meio do serviço <a href="https://formsubmit.co/privacy.pdf">FormSubmit</a>, seu texto, apelido, ID de jogador, número de partidas jogadas,
 personagem escolhido, dados do dispositivo (modelo, versão do sistema e do jogo, processador, gráficos, tela, idioma) e o registro do jogo. Só é enviado o que você confirmar no botão Enviar.</p>
@@ -78,6 +79,7 @@ as melhorias escolhidas, compras com a moeda do jogo, anúncios com recompensa a
 ao seu apelido nem ao seu ID de jogador (estão ligadas apenas ao ID aleatório da instalação) e não são vinculadas aos anúncios do jogo. No Espaço Econômico Europeu,
 no Reino Unido e na Suíça, elas só são enviadas com o seu consentimento (na mesma janela usada para os anúncios; você pode mudar isso
 em Configurações → Privacidade). O Google as mantém por no máximo 14 meses.</p>
+<p>As estatísticas também incluem o que matou seu vampiro, missões e metas concluídas, de onde vem sua moeda do jogo, quais lembretes e notificações apareceram e quais deles abriram o jogo, e se o jogo pediu uma avaliação no Google Play (o jogo nunca fica sabendo como foi a avaliação).</p>
 <p><b>Medição das nossas campanhas de publicidade.</b> Divulgamos o jogo com anúncios em outros apps e na web (<a href="https://policies.google.com/technologies/ads">Google Ads</a>). Para saber quais campanhas funcionam, o Google Analytics para Firebase envia ao Google Ads informações sobre alguns eventos do jogo (por exemplo, a primeira abertura ou uma compra) junto com o ID de publicidade do seu dispositivo. Isso serve apenas para medir e avaliar nossas campanhas, não para personalizar anúncios nem para remarketing. No Espaço Econômico Europeu, no Reino Unido e na Suíça, isso só acontece com o seu consentimento para a medição do desempenho dos anúncios (na mesma janela; você pode mudar isso em Configurações → Privacidade). Você pode redefinir ou excluir seu ID de publicidade nas configurações do celular.</p>
 
 <h2>Anúncios</h2>
@@ -96,6 +98,7 @@ nas configurações do celular, na seção Anúncios (dependendo da versão do A
 <ul>
 	<li><b>Recursos online</b> (ID de jogador, apelido, aparência, resultados, nível da conta, rankings, amigos, desafios e mensagens): para podermos oferecer
 	os recursos do jogo que você usa (execução de contrato, art. 6(1)(b) do GDPR). Sem os dados necessários para a conta online, os rankings, os amigos e os desafios não podem funcionar.</li>
+	<li><b>Mensagens da equipe do jogo</b>: nosso interesse legítimo em nos comunicar com os jogadores – um agradecimento, um pedido de desculpas ou uma resposta a um bug relatado (art. 6(1)(f) do GDPR).</li>
 	<li><b>Denúncias, bloqueios, verificação de apelidos, registro de intervenções da administração e proteção contra trapaças e contra a criação de contas em massa</b>: nosso interesse legítimo em um jogo seguro e justo
 	(art. 6(1)(f) do GDPR). O registro de intervenções também serve para tratar contestações dessas intervenções e para nos defender em eventuais ações judiciais.</li>
 	<li><b>Notificações</b>: seu consentimento para recebê-las e para o processamento do token necessário (art. 6(1)(a) do GDPR); você pode retirar esse consentimento desativando as notificações no celular.</li>
@@ -111,6 +114,7 @@ nas configurações do celular, na seção Anúncios (dependendo da versão do A
 	<li>Conta online (apelido, aparência, resultados, nível da conta, amigos, bloqueios): até você excluir a conta
 	(ou até o jogo encerrar os serviços online). Também removemos o token de notificação antes disso se o FCM informar que ele é inválido.</li>
 	<li>Desafios e mensagens: desafios concluídos, 90 dias; todos os demais, 14 dias.</li>
+	<li>Mensagens da equipe do jogo: as entregues, 90 dias após a entrega; as não entregues, até você excluir a conta (excluir a conta também as exclui). O texto da mensagem e o presente também ficam no registro de intervenções da administração (12 meses).</li>
 	<li>Denúncias: 12 meses a partir da denúncia mais recente. Se a conta denunciada for excluída nesse meio-tempo, as denúncias ainda não resolvidas contra ela ficam guardadas só para a administração do jogo (o ID de jogador e o apelido da época, os motivos com quantidades e horários – sem quem as fez) e são excluídas no mesmo prazo.</li>
 	<li>Registro de intervenções da administração: quando a administração do jogo intervém em uma conta (por exemplo, muda um apelido inadequado, bane a conta por violar as regras ou resolve denúncias), registramos quando, o quê e por quê, junto com o ID de jogador e o apelido da época. O registro é guardado por 12 meses a partir da intervenção, mesmo que você exclua a conta nesse meio-tempo, e depois é excluído automaticamente. Só a administração do jogo pode vê-lo.</li>
 	<li>Estatísticas de jogo: o Google as guarda por no máximo 14 meses.</li>

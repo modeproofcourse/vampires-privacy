@@ -44,6 +44,7 @@ For online leaderboards and friends to work, it sends the following data to the 
 	<li><b>an invite code</b> and who invited you to the game,</li>
 	<li><b>friends, challenges and messages</b>: your friends list, challenges to friends with their results and pre-written messages for challenges (the game sends no free text),</li>
 	<li><b>reports and blocks</b>: whom you report and why, and whom you block. Only the game admin sees reports; the reported player is not told about them,</li>
+	<li><b>messages from the game team</b>: if the game admin sends you a message (for example thanks for a bug report or an apology, possibly with an in-game gift), its text, the gift and when it was delivered are stored with your account,</li>
 	<li><b>a notification token</b> (only if you allow notifications): a random identifier of the app on your phone used to send you notifications about friends' challenges and a daily summary of your duel defense.
 	Notifications are delivered by <a href="https://firebase.google.com/support/privacy">Google Firebase Cloud Messaging</a>; the token is used only for this,
 	together with the game's language and your phone's time zone so that notifications arrive in your language and at a reasonable hour. It is deleted when you delete your online account or turn notifications off; if you uninstall the game,
@@ -57,7 +58,7 @@ Your nickname, appearance and results are publicly visible on leaderboards and i
 <a href="https://policies.google.com/privacy">Google Play Games</a> on your phone, the game also backs up your progress to Saved Games in your Google account
 so that it can be restored after reinstalling or on a new phone. Game data may also be included in Android's system backup
 (if you have it turned on on your phone). Both backups are managed by Google; we have no access to your Google account.</p>
-<p><b>Local reminders.</b> If you allow notifications for the game, it schedules reminders on your phone (Daily Reward, Daily Challenge before it ends, a friend's challenge before it expires); after your phone restarts, it schedules them again. They are scheduled only on the device, and nothing is sent to the server for them. You can turn them off by turning off the game's notifications in your phone settings.</p>
+<p><b>Local reminders.</b> If you allow notifications for the game, it schedules reminders on your phone (Daily Reward, Daily Challenge before it ends, a friend's challenge before it expires); after your phone restarts, it schedules them again. They are scheduled only on the device, and nothing is sent to the server for them. You can turn them off by turning off the game's notifications in your phone settings. With your consent to gameplay statistics, they only count that a reminder was shown and whether it opened the game (see Gameplay statistics).</p>
 
 <p><b>Bug reports.</b> When you send a bug report in the game, the developer receives by email, through the <a href="https://formsubmit.co/privacy.pdf">FormSubmit</a> service, your text, nickname, player ID, number of games played,
 selected character, device details (model, system and game version, processor, graphics, screen, language) and the game log. Only what you confirm with the Send button is sent.</p>
@@ -78,6 +79,7 @@ chosen upgrades, purchases with in-game currency, rewarded ads watched and scree
 to your nickname or player ID (they are tied only to the random app instance ID) and are not connected to the ads in the game. In the European Economic Area,
 the United Kingdom and Switzerland they are sent only with your consent (in the same dialog as for ads; you can change it
 in Settings → Privacy). Google keeps them for at most 14 months.</p>
+<p>The statistics also include what killed your vampire, completed quests and goals, where your in-game currency comes from, which reminders and notifications were shown and which of them opened the game, and whether the game asked for a rating on Google Play (the game never learns how the rating turned out).</p>
 <p><b>Measuring our ad campaigns.</b> We promote the game with ads in other apps and on the web (<a href="https://policies.google.com/technologies/ads">Google Ads</a>). To see which campaigns work, Google Analytics for Firebase passes information about selected in-game events (for example the first launch or a purchase) to Google Ads together with your device's advertising ID. This is used only to measure and evaluate our campaigns, not to personalize ads or for remarketing. In the European Economic Area, the United Kingdom and Switzerland this happens only with your consent to ad performance measurement (in the same dialog; you can change it in Settings → Privacy). You can reset or delete your advertising ID in your phone settings.</p>
 
 <h2>Ads</h2>
@@ -96,6 +98,7 @@ in your phone settings under Ads (depending on your Android version, you will fi
 <ul>
 	<li><b>Online features</b> (player ID, nickname, appearance, results, level, leaderboards, friends, challenges and messages): to provide you with
 	the game features you use (performance of a contract, Art. 6(1)(b) GDPR). Leaderboards, friends and challenges cannot work without the data needed for an online account.</li>
+	<li><b>Messages from the game team</b>: our legitimate interest in communicating with players – thanks, an apology or a reply to a reported bug (Art. 6(1)(f) GDPR).</li>
 	<li><b>Reports, blocks, nickname checks, the record of admin actions, and protection against cheating and mass account creation</b>: our legitimate interest in a safe and fair game
 	(Art. 6(1)(f) GDPR). The record of admin actions also lets us handle objections to those actions and defend any legal claims.</li>
 	<li><b>Notifications</b>: your consent to receiving them and to the related processing of the token (Art. 6(1)(a) GDPR); you can withdraw this consent by turning off notifications on your phone.</li>
@@ -111,6 +114,7 @@ in your phone settings under Ads (depending on your Android version, you will fi
 	<li>Online account (nickname, appearance, results, level, friends, blocks): until you delete the account
 	(or until the game ends its online services). We also remove a notification token earlier if FCM reports that it is invalid.</li>
 	<li>Challenges and messages: completed challenges 90 days; all others 14 days.</li>
+	<li>Messages from the game team: delivered ones 90 days after delivery, undelivered ones until you delete the account (deleting the account deletes them too). The message text and gift are also kept in the record of admin actions (12 months).</li>
 	<li>Reports: 12 months from the latest report. If the reported account is deleted in the meantime, unresolved reports against it are kept for the game admin only (the player ID and the nickname at the time, the reasons with counts and times – without who filed them) and are deleted on the same schedule.</li>
 	<li>Record of admin actions: when the game admin takes action on an account (for example, changes an inappropriate nickname, bans the account for breaking the rules or resolves reports), we record when, what and why, together with the player ID and the nickname at the time. The record is kept for 12 months from the action, even if you delete your account in the meantime, and is then deleted automatically. Only the game admin can see it.</li>
 	<li>Gameplay statistics: at most 14 months at Google.</li>

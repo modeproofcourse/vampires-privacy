@@ -44,6 +44,7 @@ Para que funcionen las clasificaciones en línea y los amigos, envía al servido
 	<li><b>un código de invitación</b> y quién te invitó al juego,</li>
 	<li><b>amigos, desafíos y mensajes</b>: tu lista de amigos, los desafíos a tus amigos con sus resultados y los mensajes predefinidos de los desafíos (el juego no envía texto libre),</li>
 	<li><b>reportes y bloqueos</b>: a quién reportas y por qué, y a quién bloqueas. Solo quien administra el juego ve los reportes; la persona reportada no recibe ningún aviso,</li>
+	<li><b>mensajes del equipo del juego</b>: si quien administra el juego te envía un mensaje (por ejemplo, un agradecimiento por reportar un error o una disculpa, a veces con un regalo en el juego), se guardan en tu cuenta el texto, el regalo y cuándo se entregó,</li>
 	<li><b>un token de notificaciones</b> (solo si permites las notificaciones): un identificador aleatorio de la aplicación en tu teléfono que sirve para avisarte de los desafíos de tus amigos y enviarte un resumen diario de tu defensa en los duelos.
 	Las notificaciones se entregan a través de <a href="https://firebase.google.com/support/privacy">Google Firebase Cloud Messaging</a>; el token se usa solo para esto,
 	se guarda junto con el idioma del juego y la zona horaria de tu teléfono para que las notificaciones te lleguen en tu idioma y a una hora razonable. Se borra cuando eliminas tu cuenta en línea o desactivas las notificaciones; si desinstalas el juego,
@@ -57,7 +58,7 @@ Tu apodo, tu apariencia y tus resultados se ven públicamente en las clasificaci
 <a href="https://policies.google.com/privacy">Google Play Juegos</a>, el juego también guarda una copia de seguridad de tu progreso en Juegos guardados de tu cuenta de Google,
 para que puedas recuperarlo si reinstalas el juego o cambias de teléfono. Los datos del juego también pueden incluirse en la copia de seguridad del sistema Android
 (si la tienes activada en tu teléfono). Google administra ambas copias de seguridad; nosotros no tenemos acceso a tu cuenta de Google.</p>
-<p><b>Recordatorios locales.</b> Si permites las notificaciones del juego, este programará recordatorios en tu teléfono (Recompensa diaria, Desafío diario antes de que termine, desafío de un amigo antes de que expire); después de reiniciar el teléfono, los volverá a programar. Se programan solo en el dispositivo y, para ello, no se envía nada al servidor. Para desactivarlos, desactiva las notificaciones del juego en la configuración de tu teléfono.</p>
+<p><b>Recordatorios locales.</b> Si permites las notificaciones del juego, este programará recordatorios en tu teléfono (Recompensa diaria, Desafío diario antes de que termine, desafío de un amigo antes de que expire); después de reiniciar el teléfono, los volverá a programar. Se programan solo en el dispositivo y, para ello, no se envía nada al servidor. Para desactivarlos, desactiva las notificaciones del juego en la configuración de tu teléfono. Con tu consentimiento para las estadísticas de juego, solo se cuenta que se mostró un recordatorio y si abrió el juego (consulta Estadísticas de juego).</p>
 
 <p><b>Reportes de errores.</b> Cuando envías un reporte de error en el juego, el desarrollador recibe por correo, a través del servicio <a href="https://formsubmit.co/privacy.pdf">FormSubmit</a>, tu texto, apodo, ID de jugador, número de partidas jugadas,
 personaje elegido, datos del dispositivo (modelo, versión del sistema y del juego, procesador, gráficos, pantalla, idioma) y el registro del juego. Solo se envía lo que confirmes con el botón Enviar.</p>
@@ -78,6 +79,7 @@ las mejoras elegidas, las compras con moneda del juego, los anuncios con recompe
 con tu apodo ni con tu ID de jugador (solo se asocian al ID aleatorio de instancia de la aplicación) y no se relacionan con los anuncios del juego. En el Espacio Económico Europeo,
 el Reino Unido y Suiza, solo se envían con tu consentimiento (se pide en la misma ventana que el de los anuncios; puedes cambiarlo
 en Configuración → Privacidad). Google las conserva durante un máximo de 14 meses.</p>
+<p>Las estadísticas también incluyen qué mató a tu vampiro, las misiones y metas completadas, de dónde viene tu moneda del juego, qué recordatorios y notificaciones se mostraron y cuáles abrieron el juego, y si el juego pidió una valoración en Google Play (el juego nunca sabe cómo fue la valoración).</p>
 <p><b>Medición de nuestras campañas publicitarias.</b> Promocionamos el juego con anuncios en otras aplicaciones y en la web (<a href="https://policies.google.com/technologies/ads">Google Ads</a>). Para saber qué campañas funcionan, Google Analytics para Firebase envía a Google Ads información sobre ciertos eventos del juego (por ejemplo, el primer inicio o una compra) junto con el ID de publicidad de tu dispositivo. Solo se usa para medir y evaluar nuestras campañas, no para personalizar anuncios ni para remarketing. En el Espacio Económico Europeo, el Reino Unido y Suiza, esto solo ocurre con tu consentimiento para medir el rendimiento de los anuncios (en la misma ventana; puedes cambiarlo en Configuración → Privacidad). Puedes restablecer o borrar tu ID de publicidad en la configuración de tu teléfono.</p>
 
 <h2>Anuncios</h2>
@@ -96,6 +98,7 @@ en la configuración de tu teléfono, en la sección Anuncios (según tu versió
 <ul>
 	<li><b>Funciones en línea</b> (ID de jugador, apodo, apariencia, resultados, nivel, clasificaciones, amigos, desafíos y mensajes): para ofrecerte
 	las funciones del juego que usas (ejecución de un contrato, art. 6.1.b) del RGPD). Las clasificaciones, los amigos y los desafíos no pueden funcionar sin los datos necesarios para la cuenta en línea.</li>
+	<li><b>Mensajes del equipo del juego</b>: nuestro interés legítimo en comunicarnos con los jugadores: un agradecimiento, una disculpa o una respuesta a un error reportado (art. 6.1.f) del RGPD).</li>
 	<li><b>Reportes, bloqueos, verificación de apodos, registro de intervenciones de la administración y protección contra trampas y contra la creación masiva de cuentas</b>: nuestro interés legítimo en que el juego sea seguro y justo
 	(art. 6.1.f) del RGPD). El registro de intervenciones también sirve para atender objeciones a esas intervenciones y para defendernos ante posibles reclamaciones legales.</li>
 	<li><b>Notificaciones</b>: tu consentimiento para recibirlas y para el tratamiento del token correspondiente (art. 6.1.a) del RGPD); puedes retirar ese consentimiento desactivando las notificaciones en tu teléfono.</li>
@@ -111,6 +114,7 @@ en la configuración de tu teléfono, en la sección Anuncios (según tu versió
 	<li>Cuenta en línea (apodo, apariencia, resultados, nivel, amigos, bloqueos): hasta que elimines la cuenta
 	(o hasta que el juego deje de ofrecer sus servicios en línea). También eliminamos antes el token de notificaciones si FCM informa que ya no es válido.</li>
 	<li>Desafíos y mensajes: desafíos completados, 90 días; todos los demás, 14 días.</li>
+	<li>Mensajes del equipo del juego: los entregados, 90 días desde la entrega; los no entregados, hasta que elimines la cuenta (al eliminarla también se borran). El texto del mensaje y el regalo también quedan en el registro de intervenciones de la administración (12 meses).</li>
 	<li>Reportes: 12 meses desde el último reporte. Si la cuenta reportada se elimina mientras tanto, los reportes sin resolver en su contra se conservan solo para quien administra el juego (el ID de jugador y el apodo que tenía en ese momento, los motivos con cantidades y horas, sin quién los hizo) y se eliminan en el mismo plazo.</li>
 	<li>Registro de intervenciones de la administración: cuando quien administra el juego interviene en una cuenta (por ejemplo, cambia un apodo inapropiado, expulsa la cuenta por incumplir las reglas o resuelve reportes), se registra cuándo, qué y por qué, junto con el ID de jugador y el apodo que tenía en ese momento. El registro se conserva 12 meses desde la intervención, aunque elimines tu cuenta mientras tanto, y luego se elimina automáticamente. Solo quien administra el juego puede verlo.</li>
 	<li>Estadísticas de juego: un máximo de 14 meses en Google.</li>
