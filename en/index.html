@@ -46,7 +46,7 @@ For online leaderboards and friends to work, it sends the following data to the 
 	<li><b>reports and blocks</b>: whom you report and why, and whom you block. Only the game admin sees reports; the reported player is not told about them,</li>
 	<li><b>messages from the game team</b>: if the game admin sends you a message (for example thanks for a bug report or an apology, possibly with an in-game gift), its text, the gift and when it was delivered are stored with your account,</li>
 	<li><b>your in-game currency</b>: how much gold and how many rubies you have and how much it would cost to buy what you don't own yet in the game. We use it to tune prices and rewards; other players can't see it,</li>
-	<li><b>a notification token</b> (only if you allow notifications): a random identifier of the app on your phone used to send you notifications about friends' challenges and a daily summary of your duel defense.
+	<li><b>a notification token</b> (only if you allow notifications): a random identifier of the app on your phone used to send you notifications about friends' challenges, a daily summary of your duel defense and occasional game news (such as a new version). You can turn off news separately in your phone's settings.
 	Notifications are delivered by <a href="https://firebase.google.com/support/privacy">Google Firebase Cloud Messaging</a>; the token is used only for this,
 	together with the game's language and your phone's time zone so that notifications arrive in your language and at a reasonable hour. It is deleted when you delete your online account or turn notifications off; if you uninstall the game,
 	the token may subsequently become invalid, and we remove it from the server once the service reports that it is no longer valid.</li>
