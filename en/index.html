@@ -30,11 +30,11 @@
 <nav class="langs" aria-label="Language"><a href="../" hreflang="cs" lang="cs">Čeština</a> · <b aria-current="page" lang="en">English</b> · <a href="../pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> · <a href="../es/" hreflang="es-419" lang="es-419">Español</a> · <a href="../de/" hreflang="de" lang="de">Deutsch</a> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></nav>
 <!-- <<< jazyky -->
 <h1>VAMPIRES! – Privacy Policy</h1>
-<p class="muted">Effective December 5, 2026 · Developer: Martin Gofroj</p>
+<p class="muted">Effective December 10, 2026 · Developer: Martin Gofroj</p>
 
 <h2>What the game processes</h2>
 <p>The game requires no sign-up or login and does not itself collect your name, e-mail, location or contacts
-(for data processed by Google's ad service, see Ads below).
+(the exception is the optional backup via your Google Account, see below; for data processed by Google's ad service, see Ads below).
 For online leaderboards and friends to work, it sends the following data to the server:</p>
 <ul>
 	<li><b>a random player ID</b> and a secret key generated on first launch (not linked to you as a person or to your device; the server stores only a hash of the key),</li>
@@ -59,6 +59,8 @@ Your nickname, appearance and results are publicly visible on leaderboards and i
 <a href="https://policies.google.com/privacy">Google Play Games</a> on your phone, the game also backs up your progress to Saved Games in your Google account
 so that it can be restored after reinstalling or on a new phone. Game data may also be included in Android's system backup
 (if you have it turned on on your phone). Both backups are managed by Google; we have no access to your Google account.</p>
+<p><b>Backup via your Google Account.</b> If you don't use Google Play Games, you can turn on a progress backup via your Google Account in Settings (only one backup is ever on). The game signs you in with Google (Sign in with Google) and our server (Supabase, Ireland) stores your Google Account's e-mail address and identifier, your name and a link to your profile photo if Google provides them at sign-in (we don't use these), technical sign-in data (time, IP address and device type) and the link to your player ID. The game then uploads your progress to the server (the same as on your device, including the player ID and secret key) so that it is restored after reinstalling or on a new phone. We have no access to your Google Account (we can't see your e-mails, contacts or anything else) and other players see nothing from it; the game shows only a shortened e-mail address (e.g. a•••@gmail.com).
+On a fresh install, the game quietly checks whether the phone has a Google Account that was previously signed in to the game; if so, but it isn't linked to the game, the sign-in data is deleted from the server right away. You can turn the backup off in Settings with Disconnect – the stored progress and the Google Account data are deleted. You can also remove the game's access in your Google Account settings.</p>
 <p><b>Local reminders.</b> If you allow notifications for the game, it schedules reminders on your phone (Daily Reward, Daily Challenge before it ends, a friend's challenge before it expires); after your phone restarts, it schedules them again. They are scheduled only on the device, and nothing is sent to the server for them. You can turn them off by turning off the game's notifications in your phone settings. With your consent to gameplay statistics, they only count that a reminder was shown and whether it opened the game (see Gameplay statistics).</p>
 
 <p><b>Bug reports.</b> When you send a bug report in the game, the developer receives by email, through the <a href="https://formsubmit.co/privacy.pdf">FormSubmit</a> service, your text, nickname, player ID, number of games played,
@@ -69,7 +71,7 @@ selected character, device details (model, system and game version, processor, g
 <h2>Where the data is stored</h2>
 <p>Online data is stored in a database of the <a href="https://supabase.com/privacy">Supabase</a> service in the European Union (Ireland).
 The connection is encrypted (HTTPS). We do not sell online data or use it for advertising or tracking. Supabase and its subprocessors process it to provide data storage.</p>
-<p>Supabase primarily provides its services through a Singapore-based company with a US affiliate; Google provides analytics, notifications, ads and Google Play Games. Some data may therefore also be processed outside the EEA, particularly in Singapore and the USA.
+<p>Supabase primarily provides its services through a Singapore-based company with a US affiliate; Google provides analytics, notifications, ads, Google Play Games and Sign in with Google. Some data may therefore also be processed outside the EEA, particularly in Singapore and the USA.
 Depending on the service, transfers to countries without an adequate level of data protection rely on the European Commission's Standard Contractual Clauses. Transfers to Google LLC in the USA may also rely on the
 EU-U.S. Data Privacy Framework. You can contact us at the e-mail address below for information on the safeguards used and how to obtain a copy.</p>
 
@@ -100,6 +102,7 @@ in your phone settings under Ads (depending on your Android version, you will fi
 <ul>
 	<li><b>Online features</b> (player ID, nickname, appearance, results, level, leaderboards, friends, challenges and messages): to provide you with
 	the game features you use (performance of a contract, Art. 6(1)(b) GDPR). Leaderboards, friends and challenges cannot work without the data needed for an online account.</li>
+	<li><b>Backup via your Google Account</b>: so that we can provide the progress backup you turn on (performance of a contract, Art. 6(1)(b) GDPR).</li>
 	<li><b>Messages from the game team</b>: our legitimate interest in communicating with players – thanks, an apology or a reply to a reported bug (Art. 6(1)(f) GDPR).</li>
 	<li><b>Reports, blocks, nickname checks, the record of admin actions, and protection against cheating and mass account creation</b>: our legitimate interest in a safe and fair game
 	(Art. 6(1)(f) GDPR). The record of admin actions also lets us handle objections to those actions and defend any legal claims.</li>
@@ -115,6 +118,7 @@ in your phone settings under Ads (depending on your Android version, you will fi
 <ul>
 	<li>Online account (nickname, appearance, results, level, friends, blocks): until you delete the account
 	(or until the game ends its online services). We also remove a notification token earlier if FCM reports that it is invalid.</li>
+	<li>Backup via your Google Account (Google Account e-mail address and identifier, sign-in data, stored progress): until you disconnect the backup or delete your online account (or until the game ends its online services). A sign-in that doesn't lead to a link (for example the check on a fresh install or a cancelled link) is deleted right away.</li>
 	<li>Challenges and messages: completed challenges 90 days; all others 14 days.</li>
 	<li>Messages from the game team: delivered ones 90 days after delivery, undelivered ones until you delete the account (deleting the account deletes them too). The message text and gift are also kept in the record of admin actions (12 months).</li>
 	<li>Reports: 12 months from the latest report. If the reported account is deleted in the meantime, unresolved reports against it are kept for the game admin only (the player ID and the nickname at the time, the reasons with counts and times – without who filed them) and are deleted on the same schedule.</li>
@@ -147,7 +151,7 @@ you also have these rights:</p>
 	<li><b>Know what data we have about you, have it corrected or deleted.</b> E-mail us at the address below. We will respond within 45 days.</li>
 	<li><b>No discrimination.</b> If you exercise your rights, the game will work for you just the same.</li>
 </ul>
-<p>Categories of data collected: identifiers (random player ID, app instance ID, advertising ID), nickname, in-game activity (including gameplay statistics) and ad interactions,
+<p>Categories of data collected: identifiers (random player ID, app instance ID, advertising ID; with the backup via your Google Account also the Google Account e-mail address and identifier), nickname, in-game activity (including gameplay statistics) and ad interactions,
 approximate location derived from the IP address, and diagnostic data. Purposes and recipients are described above.</p>
 
 <h2>Payments</h2>
@@ -157,10 +161,10 @@ Gameplay statistics may record which product was bought and at what price, witho
 <p><b>Vampire Supporter subscription.</b> The subscription is paid for and cancelled in Google Play (Google Play → Payments &amp; subscriptions). So that the game knows whether the subscription is active, it sends the subscription identifier with your player ID to our server; the server checks with Google Play until when the subscription is paid and whether it renews, and stores the subscription identifier, order number, product and period. <b>Supporters:</b> only if you agree (the default is not to show it), other players see your nickname in the supporter list and a heart by your nickname (which shows that you subscribe); the amount is never shown. You can withdraw consent in the Vampire Supporter window and your nickname disappears from the list right away. <b>Detailed statistics</b> (history of your last runs, damage by weapon, milestones) are calculated by the game on your device only and saved with your progress; they are not sent to the server.</p>
 
 <h2>Deleting your data</h2>
-<p>You can delete your online account with all online data (nickname, appearance, results, level, friends, challenges, messages, reports and blocks) in the game:
+<p>You can delete your online account with all online data (nickname, appearance, results, level, friends, challenges, messages, reports and blocks, backup via your Google Account) in the game:
 Settings → <b>Delete online account</b>. It is deleted immediately and permanently; all that remains is a record of any admin action (12 months), unresolved reports against the account from other players, without who filed them (12 months from the latest report), the record of verified purchases without the player ID (12 months) and, for a banned account, the fingerprint of the ID (see How long we keep data). Without the game, you can request deletion by e-mail at the address below
 (include your nickname and the invite code from Friends) – we will delete it within 30 days. Step by step: <a href="delete-account.html">Delete your account</a>.
-Uninstalling the game deletes the data stored on the device (backups in your Google account can be deleted in your Google settings).</p>
+Uninstalling the game deletes the data stored on the device (backups in your Google account can be deleted in your Google settings). You can delete the backup via your Google Account on our server in Settings with Disconnect or by deleting your online account.</p>
 <p>Rules for nicknames and behavior in the game: <a href="rules.html">Community Rules</a>.</p>
 
 <h2>Children</h2>

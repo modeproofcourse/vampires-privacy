@@ -30,11 +30,11 @@
 <nav class="langs" aria-label="Language"><b aria-current="page" lang="cs">Čeština</b> · <a href="en/" hreflang="en" lang="en">English</a> · <a href="pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> · <a href="es/" hreflang="es-419" lang="es-419">Español</a> · <a href="de/" hreflang="de" lang="de">Deutsch</a> · <a href="fr/" hreflang="fr" lang="fr">Français</a></nav>
 <!-- <<< jazyky -->
 <h1>VAMPIRES! – Zásady ochrany osobních údajů</h1>
-<p class="muted">Platné od 5.&nbsp;12.&nbsp;2026 · Vývojář: Martin Gofroj</p>
+<p class="muted">Platné od 10.&nbsp;12.&nbsp;2026 · Vývojář: Martin Gofroj</p>
 
 <h2>Co hra zpracovává</h2>
 <p>Hra nevyžaduje registraci ani přihlášení a sama nesbírá jméno, e-mail, polohu ani kontakty
-(o údajích, které zpracovává reklamní služba Google, viz Reklamy níže).
+(výjimkou je dobrovolná záloha přes účet Google, viz níže; o údajích, které zpracovává reklamní služba Google, viz Reklamy níže).
 Aby fungovaly online žebříčky a přátelé, posílá na server tyto údaje:</p>
 <ul>
 	<li><b>náhodné ID hráče</b> a tajný klíč vygenerované při prvním spuštění (nejsou spojené s tvojí osobou ani zařízením; server ukládá jen otisk klíče),</li>
@@ -59,6 +59,8 @@ Přezdívka, vzhled a výsledky jsou veřejně vidět v žebříčcích a v sezn
 <a href="https://policies.google.com/privacy">Google Play Hry</a>, hra si postup zálohuje i do Uložených her ve tvém Google účtu,
 aby se ti po přeinstalaci nebo na novém telefonu obnovil. Data hry může zálohovat také systémová záloha Androidu
 (pokud ji máš v telefonu zapnutou). Obě zálohy spravuje Google, my k tvému Google účtu přístup nemáme.</p>
+<p><b>Záloha přes účet Google.</b> Když Google Play Hry nepoužíváš, můžeš si v&nbsp;Nastavení zapnout zálohu postupu přes svůj účet Google (vždy je zapnutá jen jedna záloha). Hra tě přihlásí přes Google (Přihlášení přes Google) a&nbsp;náš server (Supabase, Irsko) si uloží e-mail a&nbsp;identifikátor tvého účtu Google, jméno a&nbsp;odkaz na profilovou fotku, pokud je Google při přihlášení předá (ty nepoužíváme), technické údaje o&nbsp;přihlášení (čas, IP adresu a&nbsp;typ zařízení) a&nbsp;propojení s&nbsp;tvým ID hráče. Pak hra na server nahrává svůj postup (stejný jako v&nbsp;zařízení, včetně ID hráče a&nbsp;tajného klíče), aby se ti po přeinstalaci nebo na novém telefonu obnovil. K&nbsp;tvému účtu Google přístup nemáme (nevidíme e-maily, kontakty ani nic jiného) a&nbsp;ostatní hráči z&nbsp;něj nic nevidí; ve hře se ukazuje jen zkrácený e-mail (např. a•••@gmail.com).
+Při první instalaci hra v&nbsp;telefonu potichu zjistí, jestli je v&nbsp;něm účet Google, který už byl ve hře přihlášený; pokud ano, ale s&nbsp;hrou propojený není, údaje z&nbsp;přihlášení se na serveru hned smažou. Zálohu zrušíš v&nbsp;Nastavení tlačítkem Odpojit – smaže se uložený postup i&nbsp;údaje z&nbsp;účtu Google. Přístup hry k&nbsp;účtu Google můžeš odebrat i&nbsp;v&nbsp;nastavení účtu Google.</p>
 <p><b>Místní připomínky.</b> Když hře povolíš oznámení, naplánuje si v telefonu připomínky (denní odměna, denní výzva před koncem, výzva přítele před propadnutím); po restartu telefonu je naplánuje znovu. Plánují se jen v zařízení a kvůli nim se na server nic neposílá. Vypneš je vypnutím oznámení hry v nastavení telefonu. Se souhlasem se statistikami hraní se do nich započítá jen to, že se připomínka ukázala a&nbsp;jestli se z&nbsp;ní hra otevřela (viz Statistiky hraní).</p>
 
 <p><b>Nahlášení chyby.</b> Když ve hře odešleš nahlášení chyby, dostane vývojář e-mailem přes službu <a href="https://formsubmit.co/privacy.pdf">FormSubmit</a> tvůj text, přezdívku, ID hráče, počet odehraných her,
@@ -69,8 +71,8 @@ zvolenou postavu, údaje o zařízení (model, verze systému a hry, procesor, g
 <h2>Kde jsou data uložená</h2>
 <p>Online údaje jsou uložené v databázi služby <a href="https://supabase.com/privacy">Supabase</a> v Evropské unii (Irsko).
 Přenos je šifrovaný (HTTPS). Online údaje neprodáváme a nepoužíváme je k reklamě ani ke sledování. Ukládá je pro nás společnost Supabase se svými subdodavateli.</p>
-<p>Supabase provozuje společnost se sídlem v Singapuru s přidruženou společností v USA; statistiky, upozornění, reklamy a Google Play Hry
-zajišťuje Google. Některé údaje se proto mohou zpracovávat i mimo EHP, zejména v Singapuru a v USA.
+<p>Supabase provozuje společnost se sídlem v Singapuru s přidruženou společností v USA; statistiky, upozornění, reklamy, Google Play Hry
+a přihlášení přes Google zajišťuje Google. Některé údaje se proto mohou zpracovávat i mimo EHP, zejména v Singapuru a v USA.
 Pro předání do zemí bez odpovídající úrovně ochrany se podle konkrétní služby používají standardní smluvní doložky Evropské komise.
 Předání společnosti Google LLC v USA může být založeno také na rámci EU–USA pro ochranu osobních údajů (EU-U.S. Data Privacy Framework).
 Informace o použitých zárukách a o tom, jak získat jejich kopii, ti pošleme, když nám napíšeš na e-mail níže.</p>
@@ -102,6 +104,7 @@ v nastavení telefonu v části Reklamy (podle verze Androidu ji najdeš pod Sou
 <ul>
 	<li><b>Online funkce</b> (ID hráče, přezdívka, vzhled, výsledky, úroveň, žebříčky, přátelé, výzvy a vzkazy): abychom ti mohli poskytovat
 	funkce hry, které používáš (plnění smlouvy, čl. 6 odst. 1 písm. b GDPR). Bez údajů potřebných pro online účet nemohou fungovat žebříčky, přátelé ani výzvy.</li>
+	<li><b>Záloha přes účet Google</b>: abychom ti mohli poskytovat zálohu postupu, kterou si zapneš (plnění smlouvy, čl. 6 odst. 1 písm. b GDPR).</li>
 	<li><b>Zprávy od týmu hry</b>: náš oprávněný zájem na komunikaci s&nbsp;hráči – poděkování, omluva nebo odpověď na nahlášenou chybu (čl. 6 odst. 1 písm. f GDPR).</li>
 	<li><b>Nahlášení, blokování, kontrola přezdívek, záznam zásahů správce, ochrana proti podvádění a&nbsp;proti hromadnému zakládání účtů</b>: náš oprávněný zájem na bezpečné a férové hře
 	(čl. 6 odst. 1 písm. f GDPR). Záznam zásahů správce slouží i&nbsp;k&nbsp;vyřizování námitek proti zásahům a&nbsp;k&nbsp;obhajobě případných právních nároků.</li>
@@ -118,6 +121,7 @@ v nastavení telefonu v části Reklamy (podle verze Androidu ji najdeš pod Sou
 <ul>
 	<li>Online účet (přezdívka, vzhled, výsledky, úroveň, přátelé, blokování): dokud účet nesmažeš
 	(nebo dokud hra neukončí online služby). Token pro upozornění odstraníme i dříve, pokud FCM ohlásí jeho neplatnost.</li>
+	<li>Záloha přes účet Google (e-mail a&nbsp;identifikátor účtu Google, údaje z&nbsp;přihlášení, uložený postup): dokud zálohu neodpojíš nebo nesmažeš online účet (nebo dokud hra neukončí online služby). Přihlášení, které k&nbsp;propojení nevede (například kontrola při první instalaci nebo zrušené propojení), se smaže hned.</li>
 	<li>Výzvy a vzkazy: dohrané 90 dní, všechny ostatní 14 dní.</li>
 	<li>Zprávy od týmu hry: doručené 90 dní od doručení, nedoručené dokud účet nesmažeš (se smazáním účtu se smažou i&nbsp;ony). Text zprávy a&nbsp;dárek jsou i&nbsp;v&nbsp;záznamu zásahů správce (12 měsíců).</li>
 	<li>Nahlášení: 12 měsíců od posledního nahlášení. Když se nahlášený účet mezitím smaže, nevyřízená nahlášení na něj zůstanou jen správci hry (ID hráče a&nbsp;tehdejší přezdívka, důvody s&nbsp;počty a&nbsp;časy – bez toho, kdo je podal) a&nbsp;smažou se ve stejném termínu.</li>
@@ -150,7 +154,7 @@ máš navíc tato práva:</p>
 	<li><b>Vědět, jaké údaje o tobě máme, nechat je opravit nebo smazat.</b> Napiš na e-mail níže. Odpovíme do 45 dnů.</li>
 	<li><b>Žádné znevýhodnění.</b> Když svá práva uplatníš, hra ti bude fungovat stejně.</li>
 </ul>
-<p>Shromažďované kategorie údajů: identifikátory (náhodné ID hráče, ID instalace aplikace, reklamní ID), přezdívka, aktivita ve hře (včetně statistik hraní) a interakce s reklamami,
+<p>Shromažďované kategorie údajů: identifikátory (náhodné ID hráče, ID instalace aplikace, reklamní ID; se zálohou přes účet Google i&nbsp;e-mail a&nbsp;identifikátor účtu Google), přezdívka, aktivita ve hře (včetně statistik hraní) a interakce s reklamami,
 přibližná poloha odvozená z IP adresy a diagnostické údaje. Účel a příjemci jsou popsaní výše.</p>
 
 <h2>Platby</h2>
@@ -160,10 +164,10 @@ Statistiky hraní mohou zaznamenat, který produkt byl koupen a za kolik, bez ja
 <p><b>Předplatné Upíří podporovatel.</b> Předplatné se platí a&nbsp;ruší v&nbsp;Google Play (Google Play → Platby a&nbsp;předplatná). Aby hra věděla, jestli předplatné platí, posílá identifikátor předplatného s&nbsp;ID hráče na náš server; server si u&nbsp;Google Play ověřuje, do kdy předplatné platí a&nbsp;jestli se obnovuje, a&nbsp;ukládá identifikátor předplatného, číslo objednávky, produkt a&nbsp;dobu platnosti. <b>Podporovatelé:</b> jen když s&nbsp;tím souhlasíš (výchozí je neukazovat), uvidí ostatní hráči tvou přezdívku v&nbsp;seznamu podporovatelů a&nbsp;srdíčko u&nbsp;přezdívky (tím je vidět, že hru předplácíš); částka se nikde neukazuje. Souhlas odvoláš v&nbsp;okně Upíří podporovatel, přezdívka pak ze seznamu hned zmizí. <b>Podrobné statistiky</b> (historie posledních her, poškození podle zbraní, milníky) počítá hra jen v&nbsp;zařízení a&nbsp;ukládá je s&nbsp;postupem; na server se neposílají.</p>
 
 <h2>Smazání údajů</h2>
-<p>Online účet se všemi online údaji (přezdívka, vzhled, výsledky, úroveň, přátelé, výzvy, vzkazy, hlášení a blokování) smažeš ve hře:
+<p>Online účet se všemi online údaji (přezdívka, vzhled, výsledky, úroveň, přátelé, výzvy, vzkazy, hlášení a blokování, záloha přes účet Google) smažeš ve hře:
 Nastavení → <b>Smazat online účet</b>. Smaže se hned a natrvalo; zůstane jen případný záznam zásahu správce (12 měsíců), nevyřízená nahlášení na účet od ostatních hráčů bez toho, kdo je podal (12 měsíců od posledního nahlášení), záznam ověřených nákupů bez ID hráče (12 měsíců) a&nbsp;u&nbsp;vyřazeného účtu otisk ID (viz Jak dlouho údaje uchováváme). Bez hry si smazání můžeš vyžádat e-mailem na adrese níže
 (uveď přezdívku a kód pozvánky z Přátel) – smažeme do 30 dnů. Podrobný postup: <a href="smazani.html">Smazání účtu</a>.
-Odinstalováním hry se smažou data uložená v zařízení (zálohy v Google účtu smažeš v nastavení Googlu).</p>
+Odinstalováním hry se smažou data uložená v zařízení (zálohy v Google účtu smažeš v nastavení Googlu). Zálohu přes účet Google na našem serveru smažeš v&nbsp;Nastavení tlačítkem Odpojit nebo smazáním online účtu.</p>
 <p>Pravidla pro přezdívky a chování ve hře: <a href="pravidla.html">Pravidla komunity</a>.</p>
 
 <h2>Děti</h2>

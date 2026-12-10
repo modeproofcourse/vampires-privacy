@@ -30,11 +30,11 @@
 <nav class="langs" aria-label="Language"><a href="../" hreflang="cs" lang="cs">Čeština</a> · <a href="../en/" hreflang="en" lang="en">English</a> · <b aria-current="page" lang="pt-BR">Português (Brasil)</b> · <a href="../es/" hreflang="es-419" lang="es-419">Español</a> · <a href="../de/" hreflang="de" lang="de">Deutsch</a> · <a href="../fr/" hreflang="fr" lang="fr">Français</a></nav>
 <!-- <<< jazyky -->
 <h1>VAMPIRES! – Política de Privacidade</h1>
-<p class="muted">Em vigor desde 5 de dezembro de 2026 · Desenvolvedor: Martin Gofroj</p>
+<p class="muted">Em vigor desde 10 de dezembro de 2026 · Desenvolvedor: Martin Gofroj</p>
 
 <h2>Quais dados o jogo processa</h2>
 <p>O jogo não exige cadastro nem login e, por conta própria, não coleta seu nome, e-mail, localização nem contatos
-(sobre os dados processados pelo serviço de anúncios do Google, veja a seção Anúncios abaixo).
+(a exceção é o backup opcional pela sua Conta do Google, veja abaixo; sobre os dados processados pelo serviço de anúncios do Google, veja a seção Anúncios abaixo).
 Para que os rankings online e o recurso de amigos funcionem, ele envia ao servidor os seguintes dados:</p>
 <ul>
 	<li><b>um ID de jogador aleatório</b> e uma chave secreta, gerados na primeira vez que o jogo é aberto (não estão ligados a você como pessoa nem ao seu dispositivo; o servidor guarda apenas um hash da chave),</li>
@@ -59,6 +59,8 @@ Seu apelido, sua aparência e seus resultados ficam visíveis publicamente nos r
 <a href="https://policies.google.com/privacy">Google Play Games</a> no celular, o jogo também faz backup do seu progresso nos Jogos salvos da sua Conta do Google,
 para que ele possa ser restaurado depois de reinstalar o jogo ou em um celular novo. Os dados do jogo também podem entrar no backup do sistema Android
 (se ele estiver ativado no seu celular). Os dois backups são gerenciados pelo Google; não temos acesso à sua Conta do Google.</p>
+<p><b>Backup pela Conta do Google.</b> Se você não usa o Google Play Games, pode ativar em Configurações o backup do progresso pela sua Conta do Google (só um backup fica ativo por vez). O jogo faz seu login com o Google (Fazer login com o Google) e nosso servidor (Supabase, Irlanda) armazena o e-mail e o identificador da sua Conta do Google, seu nome e um link para sua foto de perfil, se o Google os fornecer no login (não usamos esses dados), dados técnicos do login (horário, endereço IP e tipo de dispositivo) e o vínculo com seu ID de jogador. Depois, o jogo envia seu progresso ao servidor (o mesmo que está no dispositivo, incluindo o ID de jogador e a chave secreta) para que ele seja restaurado depois de reinstalar o jogo ou em um celular novo. Não temos acesso à sua Conta do Google (não vemos seus e-mails, contatos nem nada mais) e os outros jogadores não veem nada dela; o jogo mostra só o e-mail abreviado (por exemplo, a•••@gmail.com).
+Numa instalação nova, o jogo verifica discretamente se o celular tem uma Conta do Google que já fez login no jogo; se tiver, mas ela não estiver vinculada ao jogo, os dados do login são excluídos do servidor na hora. Você desativa o backup em Configurações com Desconectar – o progresso salvo e os dados da Conta do Google são excluídos. Você também pode remover o acesso do jogo nas configurações da sua Conta do Google.</p>
 <p><b>Lembretes locais.</b> Se você permitir as notificações do jogo, ele agenda lembretes no seu celular (Recompensa diária, Desafio diário antes de terminar, desafio de um amigo antes de expirar); depois que o celular é reiniciado, ele os agenda de novo. Eles são agendados apenas no dispositivo, e nada é enviado ao servidor por causa deles. Para desativá-los, desative as notificações do jogo nas configurações do celular. Com o seu consentimento para as estatísticas de jogo, elas registram apenas que um lembrete apareceu e se ele abriu o jogo (veja Estatísticas de jogo).</p>
 
 <p><b>Relatórios de erro.</b> Quando você envia um relatório de erro no jogo, o desenvolvedor recebe por e-mail, por meio do serviço <a href="https://formsubmit.co/privacy.pdf">FormSubmit</a>, seu texto, apelido, ID de jogador, número de partidas jogadas,
@@ -69,7 +71,7 @@ personagem escolhido, dados do dispositivo (modelo, versão do sistema e do jogo
 <h2>Onde os dados ficam armazenados</h2>
 <p>Os dados online ficam armazenados em um banco de dados do serviço <a href="https://supabase.com/privacy">Supabase</a> na União Europeia (Irlanda).
 A conexão é criptografada (HTTPS). Não vendemos os dados online nem os usamos para publicidade ou rastreamento. A Supabase e seus suboperadores os processam para armazená-los.</p>
-<p>A Supabase presta seus serviços principalmente por meio de uma empresa sediada em Singapura, com uma afiliada nos EUA; o Google fornece estatísticas, notificações, anúncios e Google Play Games. Por isso, alguns dados também podem ser processados fora do EEE, especialmente em Singapura e nos EUA.
+<p>A Supabase presta seus serviços principalmente por meio de uma empresa sediada em Singapura, com uma afiliada nos EUA; o Google fornece estatísticas, notificações, anúncios, Google Play Games e o login com o Google. Por isso, alguns dados também podem ser processados fora do EEE, especialmente em Singapura e nos EUA.
 Conforme o serviço, as transferências para países sem nível adequado de proteção de dados utilizam as cláusulas contratuais-tipo da Comissão Europeia. As transferências para a Google LLC nos EUA também podem se basear no
 EU-U.S. Data Privacy Framework (Quadro de Privacidade de Dados UE–EUA). Você pode solicitar informações sobre as garantias utilizadas e como obter uma cópia pelo e-mail de contato abaixo.</p>
 
@@ -100,6 +102,7 @@ nas configurações do celular, na seção Anúncios (dependendo da versão do A
 <ul>
 	<li><b>Recursos online</b> (ID de jogador, apelido, aparência, resultados, nível da conta, rankings, amigos, desafios e mensagens): para podermos oferecer
 	os recursos do jogo que você usa (execução de contrato, art. 6(1)(b) do GDPR). Sem os dados necessários para a conta online, os rankings, os amigos e os desafios não podem funcionar.</li>
+	<li><b>Backup pela Conta do Google</b>: para fornecer o backup do progresso que você ativar (execução de contrato, art. 6.º, n.º 1, alínea b do RGPD).</li>
 	<li><b>Mensagens da equipe do jogo</b>: nosso interesse legítimo em nos comunicar com os jogadores – um agradecimento, um pedido de desculpas ou uma resposta a um bug relatado (art. 6(1)(f) do GDPR).</li>
 	<li><b>Denúncias, bloqueios, verificação de apelidos, registro de intervenções da administração e proteção contra trapaças e contra a criação de contas em massa</b>: nosso interesse legítimo em um jogo seguro e justo
 	(art. 6(1)(f) do GDPR). O registro de intervenções também serve para tratar contestações dessas intervenções e para nos defender em eventuais ações judiciais.</li>
@@ -115,6 +118,7 @@ nas configurações do celular, na seção Anúncios (dependendo da versão do A
 <ul>
 	<li>Conta online (apelido, aparência, resultados, nível da conta, amigos, bloqueios): até você excluir a conta
 	(ou até o jogo encerrar os serviços online). Também removemos o token de notificação antes disso se o FCM informar que ele é inválido.</li>
+	<li>Backup pela Conta do Google (e-mail e identificador da Conta do Google, dados do login, progresso salvo): até você desconectar o backup ou excluir sua conta online (ou até o jogo encerrar os serviços online). Um login que não termina em vínculo (por exemplo, a verificação numa instalação nova ou um vínculo cancelado) é excluído na hora.</li>
 	<li>Desafios e mensagens: desafios concluídos, 90 dias; todos os demais, 14 dias.</li>
 	<li>Mensagens da equipe do jogo: as entregues, 90 dias após a entrega; as não entregues, até você excluir a conta (excluir a conta também as exclui). O texto da mensagem e o presente também ficam no registro de intervenções da administração (12 meses).</li>
 	<li>Denúncias: 12 meses a partir da denúncia mais recente. Se a conta denunciada for excluída nesse meio-tempo, as denúncias ainda não resolvidas contra ela ficam guardadas só para a administração do jogo (o ID de jogador e o apelido da época, os motivos com quantidades e horários – sem quem as fez) e são excluídas no mesmo prazo.</li>
@@ -147,7 +151,7 @@ também tem estes direitos:</p>
 	<li><b>Saber quais dados temos sobre você e pedir que sejam corrigidos ou excluídos.</b> Envie um e-mail para o endereço abaixo. Responderemos em até 45 dias.</li>
 	<li><b>Sem discriminação.</b> Se você exercer seus direitos, o jogo continuará funcionando do mesmo jeito para você.</li>
 </ul>
-<p>Categorias de dados coletados: identificadores (ID de jogador aleatório, ID da instalação do app, ID de publicidade), apelido, atividade no jogo (incluindo estatísticas de jogo) e interações com anúncios,
+<p>Categorias de dados coletados: identificadores (ID de jogador aleatório, ID da instalação do app, ID de publicidade; com o backup pela Conta do Google, também o e-mail e o identificador da Conta do Google), apelido, atividade no jogo (incluindo estatísticas de jogo) e interações com anúncios,
 localização aproximada obtida a partir do endereço IP e dados de diagnóstico. As finalidades e os destinatários estão descritos acima.</p>
 
 <h2>Pagamentos</h2>
@@ -157,10 +161,10 @@ As estatísticas de jogo podem registrar qual produto foi comprado e por qual pr
 <p><b>Assinatura Apoiador vampiro.</b> A assinatura é paga e cancelada no Google Play (Google Play → Pagamentos e assinaturas). Para saber se a assinatura está ativa, o jogo envia o identificador da assinatura com seu ID de jogador para o nosso servidor; o servidor confere com o Google Play até quando a assinatura está paga e se ela renova, e guarda o identificador da assinatura, o número do pedido, o produto e o período. <b>Apoiadores:</b> só se você concordar (o padrão é não mostrar), outros jogadores veem seu apelido na lista de apoiadores e um coração ao lado do seu apelido (o que mostra que você assina); o valor nunca é mostrado. Você pode retirar o consentimento na janela Apoiador vampiro, e seu apelido some da lista na hora. <b>As estatísticas detalhadas</b> (histórico das suas últimas partidas, dano por arma, marcos) são calculadas pelo jogo só no seu aparelho e salvas com o seu progresso; elas não são enviadas ao servidor.</p>
 
 <h2>Exclusão dos seus dados</h2>
-<p>Você pode excluir sua conta online com todos os dados online (apelido, aparência, resultados, nível da conta, amigos, desafios, mensagens, denúncias e bloqueios) no jogo:
+<p>Você pode excluir sua conta online com todos os dados online (apelido, aparência, resultados, nível da conta, amigos, desafios, mensagens, denúncias e bloqueios, backup pela Conta do Google) no jogo:
 Configurações → <b>Excluir conta online</b>. A exclusão é imediata e definitiva; ficam apenas, se houver, o registro de uma intervenção da administração (12 meses), as denúncias não resolvidas feitas por outros jogadores contra a conta, sem quem as fez (12 meses a partir da denúncia mais recente), o registro de compras verificadas sem o ID de jogador (12 meses) e, no caso de uma conta banida, a impressão digital do ID (veja Por quanto tempo guardamos os dados). Sem o jogo, você pode pedir a exclusão por e-mail no endereço abaixo
 (informe seu apelido e o código de convite que aparece em Amigos) – vamos excluí-la em até 30 dias. Passo a passo: <a href="delete-account.html">Excluir sua conta</a>.
-Ao desinstalar o jogo, os dados salvos no dispositivo são excluídos (os backups na sua Conta do Google podem ser excluídos nas configurações do Google).</p>
+Ao desinstalar o jogo, os dados salvos no dispositivo são excluídos (os backups na sua Conta do Google podem ser excluídos nas configurações do Google). O backup pela Conta do Google no nosso servidor você exclui em Configurações com Desconectar ou excluindo sua conta online.</p>
 <p>Regras para apelidos e para o comportamento no jogo: <a href="rules.html">Regras da Comunidade</a>.</p>
 
 <h2>Crianças</h2>
