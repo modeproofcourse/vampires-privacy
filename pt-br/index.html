@@ -40,7 +40,7 @@ Para que os rankings online e o recurso de amigos funcionem, ele envia ao servid
 	<li><b>um ID de jogador aleatório</b> e uma chave secreta, gerados na primeira vez que o jogo é aberto (não estão ligados a você como pessoa nem ao seu dispositivo; o servidor guarda apenas um hash da chave),</li>
 	<li><b>o apelido</b> que você escolhe no jogo (o padrão é “Vampiro” com um número aleatório),</li>
 	<li><b>a aparência</b>: os trajes, chapéus e efeitos de saída e retorno que você escolhe para seus vampiros em Aparência, a cor do seu nome, a música escolhida e a lista de itens de Aparência e músicas que você possui (assim vemos do que os jogadores gostam); para membros da equipe do jogo, também o selo Equipe do jogo,</li>
-	<li><b>resultados das partidas</b>: pontuação, duração da partida, número de abates, personagem escolhido e data e hora da partida, e um resumo da partida (armas, evoluções e outras melhorias, dano por arma, o que matou seu vampiro, chefes), que usamos para ajustar a dificuldade e o equilíbrio do jogo, e a fluidez do jogo (quadros por segundo, o que o deixou lento, modelo do aparelho e chip gráfico), que usamos para melhorar o desempenho em celulares mais fracos,</li>
+	<li><b>resultados das partidas</b>: pontuação, duração da partida, número de abates, personagem escolhido e data e hora da partida, e um resumo da partida (armas, evoluções e outras melhorias, dano por arma, o que matou seu vampiro, chefes), que usamos para ajustar a dificuldade e o equilíbrio do jogo, e a fluidez do jogo (quadros por segundo, o que o deixou lento, modelo do aparelho, chip gráfico, memória, número de núcleos do processador, taxa de atualização e resolução da tela), que usamos para melhorar o desempenho em celulares mais fracos,</li>
 	<li><b>um código de convite</b> e quem convidou você para o jogo,</li>
 	<li><b>amigos, desafios e mensagens</b>: sua lista de amigos, os desafios entre amigos com os resultados e as mensagens prontas dos desafios (o jogo não envia texto livre),</li>
 	<li><b>denúncias e bloqueios</b>: quem você denuncia e por quê, e quem você bloqueia. Só a administração do jogo vê as denúncias; o jogador denunciado não é avisado,</li>
@@ -118,7 +118,7 @@ nas configurações do celular, na seção Anúncios (dependendo da versão do A
 <ul>
 	<li>Conta online (apelido, aparência, resultados, nível da conta, amigos, bloqueios): até você excluir a conta
 	(ou até o jogo encerrar os serviços online). Também removemos o token de notificação antes disso se o FCM informar que ele é inválido.</li>
-	<li>Resumo da partida e dados de fluidez (incluindo modelo do aparelho e chip gráfico): 60 dias; depois são excluídos (o resultado da partida continua).</li>
+	<li>Resumo da partida e dados de fluidez (incluindo dados do aparelho): 60 dias; depois são excluídos (o resultado da partida continua).</li>
 	<li>Backup pela Conta do Google (e-mail e identificador da Conta do Google, dados do login, progresso salvo): até você desconectar o backup ou excluir sua conta online (ou até o jogo encerrar os serviços online). Um login que não termina em vínculo (por exemplo, um vínculo cancelado) é excluído na hora.</li>
 	<li>Desafios e mensagens: desafios concluídos, 90 dias; todos os demais, 14 dias.</li>
 	<li>Mensagens da equipe do jogo: as entregues, 90 dias após a entrega; as não entregues, até você excluir a conta (excluir a conta também as exclui). O texto da mensagem e o presente também ficam no registro de intervenções da administração (12 meses).</li>
